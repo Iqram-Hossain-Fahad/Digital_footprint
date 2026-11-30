@@ -67,6 +67,91 @@ section {
 	padding: 40px 0;
 }
 
+/* ---------- Home: hero section (laptop view) ---------- */
+/* Hero box: video sits behind the text */
+.hero {
+	position: relative;
+	height: 560px;
+	padding: 0;
+	overflow: hidden;
+}
+
+/* Video fills the whole hero */
+.hero-video {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* Dark layer on top of the video */
+.hero-overlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background-color: #0B0B0B;
+	opacity: 0.55;
+}
+
+/* Text sits above the video and the dark layer */
+.hero-text {
+	position: relative;
+	padding-top: 100px;
+}
+
+/* Small pink label */
+.hero-badge {
+	background-color: #FBCED7;
+	color: #0B0B0B;
+	font-family: 'Fredoka', sans-serif;
+	font-size: 14px;
+	padding: 6px 14px;
+	border-radius: 50px;
+}
+
+.hero-text h1 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 64px;
+	color: #FFFFFF;
+	width: 640px;
+	margin: 20px 0 16px;
+}
+
+.hero-text p {
+	font-size: 19px;
+	color: #F2F2F2;
+	width: 540px;
+	margin-bottom: 30px;
+}
+
+/* Green Get Started button */
+.hero-btn {
+	background-color: #A0DB7A;
+	color: #0B0B0B;
+	font-family: 'Fredoka', sans-serif;
+	font-size: 18px;
+	padding: 14px 32px;
+	border-radius: 50px;
+}
+
+.hero-btn:hover {
+	background-color: #EFFCD9;
+	color: #0B0B0B;
+}
+
+/* Video credit, bottom right */
+.hero-credit {
+	position: absolute;
+	right: 32px;
+	bottom: 10px;
+	font-size: 13px;
+	color: #E6E6E6;
+}
+
 
 /* ========== END IQRAM ========== */
 

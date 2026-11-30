@@ -40,12 +40,23 @@
 	<!-- Main content -->
 	<main>
 
-		<!-- Hero section -->
-		<section>
-			<div class="container">
-				<h1>Lorem ipsum dolor</h1>
-				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+		<!-- Hero section: background video with text on top -->
+		<section class="hero">
+			<!-- Background video (Dima Krivoy, Pexels) -->
+			<video class="hero-video" autoplay muted loop playsinline>
+				<source src="images/hero-video-ihf.mp4" type="video/mp4">
+			</video>
+			<!-- Dark layer so the text is easy to read -->
+			<div class="hero-overlay"></div>
+			<!-- Text on top of the video -->
+			<div class="container hero-text">
+				<span class="hero-badge">SDG 13 &middot; Climate Action</span>
+				<h1>Every click leaves a footprint.</h1>
+				<p>Streaming, emails and cloud storage all run on energy. Find out how big your digital footprint is, and how to shrink it.</p>
+				<a class="btn hero-btn" href="calculator.html">Get Started</a>
 			</div>
+			<!-- Video credit -->
+			<p class="hero-credit">Video: Dima Krivoy / Pexels</p>
 		</section>
 
 		<!-- Three columns -->
