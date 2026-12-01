@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+	<meta charset="UTF-8">
 	<!-- Page info -->
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="author" content="Iqram Hossain Fahad">
@@ -41,34 +42,83 @@
 	<!-- Main content -->
 	<main>
 
-		<!-- Leaderboard section -->
+		<!-- Banner: forest photo with page title -->
+		<section class="lb-banner">
+			<img class="lb-banner-img" src="images/leaderboard-banner-ihf.jpg" alt="Aerial view of a green pine forest">
+			<div class="lb-title">
+				<h1>Leaderboard</h1>
+				<p>Points from the Quiz and Challenges</p>
+			</div>
+			<p class="lb-credit">Photo: Jason Leem / Unsplash</p>
+		</section>
+
+		<!-- Podium: top 3 players -->
+		<section>
+			<div class="container podium">
+				<!-- 2nd place -->
+				<div class="podium-place">
+					<span class="avatar">LM</span>
+					<p><b>LowCarbonLiam</b><br>585 pts</p>
+					<div class="podium-block podium-second">2nd</div>
+				</div>
+				<!-- 1st place -->
+				<div class="podium-place">
+					<span class="avatar">AO</span>
+					<p><b>Aoife_Green</b><br>640 pts</p>
+					<div class="podium-block podium-first">1st</div>
+				</div>
+				<!-- 3rd place -->
+				<div class="podium-place">
+					<span class="avatar">SR</span>
+					<p><b>Sara.Recycles</b><br>520 pts</p>
+					<div class="podium-block podium-third">3rd</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Score table: rank 4 and below -->
 		<section>
 			<div class="container">
-				<h1>Lorem ipsum</h1>
-				<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-
-				<!-- Score table -->
-				<table class="table">
-					<tr>
-						<th>Rank</th>
-						<th>Name</th>
-						<th>Points</th>
-					</tr>
-					<tr>
-						<td>1</td>
-						<td>Lorem</td>
-						<td>00</td>
-					</tr>
-					<tr>
-						<td>2</td>
-						<td>Ipsum</td>
-						<td>00</td>
-					</tr>
-					<tr>
-						<td>3</td>
-						<td>Dolor</td>
-						<td>00</td>
-					</tr>
+				<table class="table score-table">
+					<thead>
+						<tr>
+							<th>Rank</th>
+							<th>Name</th>
+							<th>Points</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>4</td>
+							<td><span class="avatar small-avatar">EE</span>EcoEoin</td>
+							<td>480</td>
+						</tr>
+						<tr>
+							<td>5</td>
+							<td><span class="avatar small-avatar">MS</span>Maya.Saves</td>
+							<td>450</td>
+						</tr>
+						<tr>
+							<td>6</td>
+							<td><span class="avatar small-avatar">KC</span>Kian_Climate</td>
+							<td>410</td>
+						</tr>
+						<tr>
+							<td>7</td>
+							<td><span class="avatar small-avatar">NP</span>NoraNoPlastic</td>
+							<td>350</td>
+						</tr>
+						<tr>
+							<td>8</td>
+							<td><span class="avatar small-avatar">TT</span>TomTurnsOff</td>
+							<td>240</td>
+						</tr>
+						<tr>
+							<td>9</td>
+							<td><span class="avatar small-avatar">GG</span>GreenGrace</td>
+							<td>190</td>
+						</tr>
+					</tbody>
 				</table>
 			</div>
 		</section>

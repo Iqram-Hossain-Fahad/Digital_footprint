@@ -252,6 +252,124 @@ section {
 	color: #0B0B0B;
 }
 
+/* ---------- Leaderboard: banner ---------- */
+/* Banner box: photo sits behind the title */
+.lb-banner {
+	position: relative;
+	height: 300px;
+	padding: 0;
+	overflow: hidden;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+/* Photo fills the whole banner */
+.lb-banner-img {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+/* White title box in the middle */
+.lb-title {
+	position: relative;
+	background-color: #FFFFFF;
+	border-radius: 22px;
+	padding: 22px 44px;
+	text-align: center;
+}
+
+.lb-title h1 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 46px;
+	margin: 0;
+}
+
+.lb-title p {
+	margin: 6px 0 0;
+}
+
+/* Photo credit, bottom right */
+.lb-credit {
+	position: absolute;
+	right: 24px;
+	bottom: 4px;
+	font-size: 13px;
+	color: #F2F2F2;
+}
+
+/* ---------- Leaderboard: podium ---------- */
+/* Three places side by side, lined up at the bottom */
+.podium {
+	display: flex;
+	justify-content: center;
+	align-items: flex-end;
+	gap: 20px;
+	text-align: center;
+}
+
+.podium-place {
+	width: 220px;
+}
+
+/* Centre the initials circle */
+.podium-place .avatar {
+	margin: 0 auto 10px;
+}
+
+.podium-block {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 34px;
+	border-radius: 18px 18px 0 0;
+	padding-top: 30px;
+}
+
+/* Different height and colour for each place */
+.podium-first {
+	background-color: #A0DB7A;
+	height: 170px;
+}
+
+.podium-second {
+	background-color: #FBCED7;
+	height: 120px;
+}
+
+.podium-third {
+	background-color: #F79AAE;
+	height: 90px;
+}
+
+/* ---------- Leaderboard: score table ---------- */
+.score-table {
+	width: 880px;
+	margin: 0 auto;
+}
+
+/* Green header row */
+.score-table th {
+	background-color: #A0DB7A;
+	font-family: 'Fredoka', sans-serif;
+}
+
+/* Pink on every second row */
+.score-table tbody tr:nth-child(even) td {
+	background-color: #FBCED7;
+}
+
+/* Smaller initials circle inside the table */
+.small-avatar {
+	display: inline-flex;
+	width: 34px;
+	height: 34px;
+	font-size: 14px;
+	margin-right: 10px;
+}
+
 
 /* ========== END IQRAM ========== */
 
