@@ -152,6 +152,106 @@ section {
 	color: #E6E6E6;
 }
 
+/* ---------- Home: features ---------- */
+.section-title {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 36px;
+}
+
+.feature-card {
+	background-color: #EFFCD9;
+	border-radius: 24px;
+	overflow: hidden;
+	padding-bottom: 24px;
+}
+
+.feature-card img {
+	width: 100%;
+	height: 210px;
+	object-fit: cover;
+}
+
+.feature-card h3 {
+	font-family: 'Fredoka', sans-serif;
+	margin: 20px 24px 8px;
+}
+
+.feature-card p {
+	margin: 0 24px 20px;
+}
+
+/* Black outline Open button */
+.card-btn {
+	border: 2px solid #0B0B0B;
+	border-radius: 50px;
+	margin-left: 24px;
+	font-family: 'Fredoka', sans-serif;
+}
+
+/* ---------- Home: stats ---------- */
+.stat-box {
+	background-color: #A0DB7A;
+	border-radius: 20px;
+	padding: 26px;
+	text-align: center;
+}
+
+.stat-box h3 {
+	font-family: 'Fredoka', sans-serif;
+	font-size: 42px;
+}
+
+.stat-box p {
+	margin: 0;
+}
+
+.stat-source {
+	font-size: 13px;
+	color: #555555;
+	margin-top: 10px;
+}
+
+/* ---------- Home: leaderboard preview ---------- */
+.preview-box {
+	background-color: #FBCED7;
+	border-radius: 24px;
+	padding: 30px;
+}
+
+/* White box for each player */
+.player {
+	background-color: #FFFFFF;
+	border-radius: 18px;
+	padding: 16px;
+	display: flex;
+	align-items: center;
+	gap: 14px;
+}
+
+.player p {
+	margin: 0;
+}
+
+/* Black circle with initials */
+.avatar {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	background-color: #0B0B0B;
+	color: #A0DB7A;
+	font-family: 'Fredoka', sans-serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.preview-link {
+	display: inline-block;
+	margin-top: 20px;
+	font-family: 'Fredoka', sans-serif;
+	color: #0B0B0B;
+}
+
 
 /* ========== END IQRAM ========== */
 
