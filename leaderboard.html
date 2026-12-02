@@ -87,39 +87,64 @@
 							<th>Points</th>
 						</tr>
 					</thead>
-					<tbody>
+					<!-- New players are added here by js/script.js -->
+					<tbody id="score-rows">
 						<tr>
 							<td>4</td>
-							<td><span class="avatar small-avatar">EE</span>EcoEoin</td>
+							<td>EcoEoin</td>
 							<td>480</td>
 						</tr>
 						<tr>
 							<td>5</td>
-							<td><span class="avatar small-avatar">MS</span>Maya.Saves</td>
+							<td>Maya.Saves</td>
 							<td>450</td>
 						</tr>
 						<tr>
 							<td>6</td>
-							<td><span class="avatar small-avatar">KC</span>Kian_Climate</td>
+							<td>Kian_Climate</td>
 							<td>410</td>
 						</tr>
 						<tr>
 							<td>7</td>
-							<td><span class="avatar small-avatar">NP</span>NoraNoPlastic</td>
+							<td>NoraNoPlastic</td>
 							<td>350</td>
 						</tr>
 						<tr>
 							<td>8</td>
-							<td><span class="avatar small-avatar">TT</span>TomTurnsOff</td>
+							<td>TomTurnsOff</td>
 							<td>240</td>
 						</tr>
 						<tr>
 							<td>9</td>
-							<td><span class="avatar small-avatar">GG</span>GreenGrace</td>
+							<td>GreenGrace</td>
 							<td>190</td>
 						</tr>
 					</tbody>
 				</table>
+			</div>
+		</section>
+
+		<!-- Join form: checked by js/script.js -->
+		<section>
+			<div class="container">
+				<form class="join-form" id="join-form" novalidate>
+					<h2 class="section-title">Join the leaderboard</h2>
+
+					<label for="nickname">Nickname</label>
+					<input class="form-control" type="text" id="nickname">
+					<p class="error" id="nickname-error"></p>
+
+					<label for="email">Email</label>
+					<input class="form-control" type="email" id="email">
+					<p class="error" id="email-error"></p>
+
+					<input type="checkbox" id="agree">
+					<label for="agree">Show my nickname on the public leaderboard</label>
+					<p class="error" id="agree-error"></p>
+
+					<button class="btn hero-btn" type="submit">Join now</button>
+					<p id="form-success"></p>
+				</form>
 			</div>
 		</section>
 
@@ -134,5 +159,7 @@
 	</footer>
 
 
+	<!-- JavaScript -->
+	<script src="js/script.js"></script>
 </body>
 </html>
